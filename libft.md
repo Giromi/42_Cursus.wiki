@@ -11,7 +11,7 @@
 - [ ] (for unchecked checkbox)
 - [x] (for checked checkbox)
 - [ ]
-## main 문
+# main 문
 
 ### isalpha_main
 ```c
