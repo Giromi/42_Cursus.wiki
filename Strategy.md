@@ -13,9 +13,15 @@
 
 - [ ] sfd
 - [ ] sfd
+<<<<<<< HEAD
 - [ ] sfd
 - [ ] sfd
 
+=======
+- [ ] putnbr_fd 잘되는 지 확인하기
+- [ ] lstmap => new NULL 필요한 지 체크하기
+- [ ] memcmp : 수정한 것 잘 되는지 체크하기
+>>>>>>> 70de2ef2e10cc1ff5a51acbbfeb0fcedb9ff1d20
 ## What?
 1. 문제
 2. 구현해야 할 부분
