@@ -7,9 +7,12 @@
 [get_next_line](https://github.com/Giromi/42_Cursus/wiki/get_next_line)
 
 [get_next_line](https://github.com/Giromi/42_Cursus/wiki/get_next_line)
+
 ## How?
 - 각 페이지마다 프로젝트 이름이 들어가게 되고, 디펜스를 한다는 가정으로 위키를 작성하게 된다.
 
+- [ ] sfd
+- [ ] sfd
 - [ ] sfd
 - [ ] sfd
 
@@ -19,3 +22,4 @@
 3. 놓치지 말아야 할 포인트
 4. sdfs
 5. dfsdf
+j3kjlk
