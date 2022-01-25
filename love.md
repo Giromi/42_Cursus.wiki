@@ -5,7 +5,6 @@
 
 1. 아dfsdf
 ---
-![image](https://user-images.githubusercontent.com/60354633/150995435-b57ee4d4-08f9-4099-8d02-2bdcbbff7abf.png)
 
 I think only of you forever
 ## 몽이는 뚠뚠 오늘도 뚠뚠 너무 예뻐요 ㅎㅎ
