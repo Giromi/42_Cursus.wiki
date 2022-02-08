@@ -44,11 +44,11 @@ var/log : 남은 용량
 
 ```
 $ su
-$ (암호)
+$ (password)
 ```
 
 ```
-$ apt-get install openssh-server
+# apt-get install openssh-server
 ```
 If ssh is installed already, You just skip next step.
 
