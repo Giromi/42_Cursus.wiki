@@ -35,3 +35,9 @@ var/log : 남은 용량
 그 외에는 /var와 동일
 
 
+
+
+
+## Setting the ssh
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/60354633/152948501-35231029-718e-4f1e-8546-7af284c9fdb9.png">
