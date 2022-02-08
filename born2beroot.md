@@ -40,4 +40,20 @@ var/log : 남은 용량
 
 ## Setting the ssh
 
+### installation of ssh
+
+```
+$ su
+$ (암호)
+```
+
+```
+$ apt-get install openssh-server
+```
+If ssh is installed already, You just skip next step.
+
+### Check ssh status
+
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/60354633/152948501-35231029-718e-4f1e-8546-7af284c9fdb9.png">
+
+
