@@ -57,3 +57,36 @@ If ssh is installed already, You just skip next step.
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/60354633/152948501-35231029-718e-4f1e-8546-7af284c9fdb9.png">
 
 
+
+# Theory
+
+### What is different debian or CentOS?
+- both are linux OS
+- centOS :
+
+  - for company
+  - The patch is slow because of supporting for community not red-hot when issues come out.
+  - RPM format, yum/dnf package manager
+
+- debian : 
+
+  - for person
+  - The manual is wirten detail due to distribution what debian is made by community.
+  - DEB format, dpkg/apt package manager
+
+### The difference between apt and aptitude
+There are tools in managing package apt, dpkg and aptitude.
+
+1. apt \
+: 
+
+2. dpkg \
+: 
+
+3. aptitude \
+:
+
+
+
+
+
